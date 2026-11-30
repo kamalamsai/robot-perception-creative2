@@ -14,7 +14,5 @@ We compare MegaLoc, CosPlace, DINOv2 and a simple hand-made baseline on 86 image
 2. Open `campus_vpr.ipynb` in Google Colab and select a T4 GPU.
 3. Run all cells and upload the zip when asked. The last cell downloads `scores.json`.
 
-The released models are used as they are; nothing is trained. The hand-made baseline is computed in the browser and can vary slightly between browsers.
-
 ## Photo credits
 The photos in the Real world section are from Wikimedia Commons. Each caption on the page gives the photographer, licence and source.
